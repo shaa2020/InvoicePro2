@@ -1,0 +1,6 @@
+{
+  "name": "InvoicePro",
+  "description": "Professional Mobile Invoice Maker with offline-first Room database, branding customizer, Euro-based tax calculations, and clean PDF document export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
